@@ -25,7 +25,9 @@
 
   // Nouvelles affichées sur l'accueil, la plus récente en premier. Exemple :
   // { "titre": "Soirée construction", "date": "3 janvier", "texte": "Rendez-vous à 20 h." }
-  "actualites": [],
+  "actualites": [
+    { "titre": "Le menu du jeu fait peau neuve", "date": "31 décembre", "texte": "Des onglets, un guide des mods, les têtes des joueurs en ligne et quatre niveaux de qualité. Mets à jour le launcher pour en profiter." }
+  ],
 
   // Adresse https de ce même fichier en ligne. Si elle est remplie,
   // tous les launchers suivent la version en ligne à chaque ouverture.
