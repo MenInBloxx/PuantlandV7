@@ -1,0 +1,43 @@
+{
+  // ------------------------------------------------------------------
+  //  Configuration de PuantLand. C'est le seul fichier à modifier.
+  //  Les lignes qui commencent par // sont des commentaires.
+  // ------------------------------------------------------------------
+
+  "nom": "PuantLand",
+
+  // Adresse du serveur, par exemple "play.exemple.fr" ou "12.34.56.78:25565".
+  // Vide : le jeu s'ouvre sur le menu principal.
+  "serveur": "91.197.6.19:24930",
+
+  // Le modpack, exporté depuis Modrinth App. Il donne la version de Minecraft,
+  // celle de NeoForge et tous les mods. Deux possibilités :
+  //   "PuantLand.mrpack"            le fichier est à côté du launcher
+  //   "https://.../PuantLand.mrpack" le fichier est en ligne : une mise à jour
+  //                                 arrive chez tout le monde sans rien renvoyer
+  "modpack": "https://raw.githubusercontent.com/MenInBloxx/PuantlandV7/main/PuantLand.mrpack",
+
+  // Utilisé seulement si "modpack" est vide (voir LISEZ-MOI.txt).
+  "minecraft": "1.21.1",
+  "loader": "neoforge",
+  "versionLoader": "auto",
+  "mods": ["create", "sodium", "lithium"],
+
+  // Nouvelles affichées sur l'accueil, la plus récente en premier. Exemple :
+  // { "titre": "Soirée construction", "date": "3 janvier", "texte": "Rendez-vous à 20 h." }
+  "actualites": [],
+
+  // Adresse https de ce même fichier en ligne. Si elle est remplie,
+  // tous les launchers suivent la version en ligne à chaque ouverture.
+  "configEnLigne": "https://raw.githubusercontent.com/MenInBloxx/PuantlandV7/main/puantland.json",
+
+  // Où le launcher cherche ses propres mises à jour.
+  "misesAJour": "https://raw.githubusercontent.com/MenInBloxx/PuantlandV7/main/launcher/version.json",
+
+  // Identifiant d'application Microsoft (public, ce n'est pas un mot de passe).
+  // Vide : la connexion passe par le launcher officiel Minecraft.
+  "clientIdMicrosoft": "",
+
+  // Mémoire donnée au jeu par défaut, en Go
+  "memoireGo": 4
+}
