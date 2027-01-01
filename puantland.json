@@ -26,6 +26,7 @@
   // Nouvelles affichées sur l'accueil, la plus récente en premier. Exemple :
   // { "titre": "Soirée construction", "date": "3 janvier", "texte": "Rendez-vous à 20 h." }
   "actualites": [
+    { "titre": "PuantLand sur Discord", "date": "1er janvier", "texte": "Ton profil Discord montre ce que tu fais : miner, te battre, conduire ou jouer au casino. Mets à jour le launcher, puis clique sur Jouer. Ça se coupe dans les réglages." },
     { "titre": "Huit nouveaux mods", "date": "1er janvier", "texte": "Chat vocal, casino, voitures, télés, appareil photo, chapeaux, nouveaux sons et Nirvana. Mets à jour le modpack, puis appuie sur V en jeu pour régler ton micro." },
     { "titre": "L'arbre de recherche", "date": "31 décembre", "texte": "Donnez des ressources ensemble pour débloquer /home, /tpa, le storage commun, plus de claims, le Nether et l'End. Mets à jour le launcher, puis ouvre l'onglet Arbre du menu Échap." },
     { "titre": "Les quêtes arrivent", "date": "31 décembre", "texte": "77 quêtes du début à la fin de partie. Mets à jour le launcher, puis ouvre l'onglet Quêtes du menu Échap." },
@@ -42,6 +43,11 @@
   // Identifiant d'application Microsoft (public, ce n'est pas un mot de passe).
   // Vide : la connexion passe par le launcher officiel Minecraft.
   "clientIdMicrosoft": "",
+
+  // Activité affichée sur le profil Discord des joueurs : l'"Application ID" du
+  // portail Discord (public, ce n'est pas un mot de passe). Vide : rien n'est affiché.
+  "discord": "1588576931115442227",
+  "discordImage": "https://raw.githubusercontent.com/MenInBloxx/PuantlandV7/main/launcher/logo-discord.png",
 
   // Mémoire donnée au jeu par défaut, en Go
   "memoireGo": 4
