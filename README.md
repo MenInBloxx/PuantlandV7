@@ -12,3 +12,7 @@ Le launcher et le modpack du serveur PuantLand (Minecraft 1.21.1, NeoForge).
 ## Mettre à jour
 
 Un bouton « Mettre à jour » apparaît dans le launcher quand il y a du nouveau.
+
+## Jouer avec l'application Modrinth
+
+Télécharge [PuantLand-Modrinth.mrpack](https://github.com/MenInBloxx/PuantlandV7/raw/main/modrinth/PuantLand-Modrinth.mrpack), puis ouvre-le avec Modrinth. Il contient tous les mods et l'interface du jeu. Il ne se met pas à jour tout seul : à chaque nouvelle version, il faut le réimporter.
