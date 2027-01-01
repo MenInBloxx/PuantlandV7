@@ -26,6 +26,7 @@
   // Nouvelles affichées sur l'accueil, la plus récente en premier. Exemple :
   // { "titre": "Soirée construction", "date": "3 janvier", "texte": "Rendez-vous à 20 h." }
   "actualites": [
+    { "titre": "Huit nouveaux mods", "date": "1er janvier", "texte": "Chat vocal, casino, voitures, télés, appareil photo, chapeaux, nouveaux sons et Nirvana. Mets à jour le modpack, puis appuie sur V en jeu pour régler ton micro." },
     { "titre": "L'arbre de recherche", "date": "31 décembre", "texte": "Donnez des ressources ensemble pour débloquer /home, /tpa, le storage commun, plus de claims, le Nether et l'End. Mets à jour le launcher, puis ouvre l'onglet Arbre du menu Échap." },
     { "titre": "Les quêtes arrivent", "date": "31 décembre", "texte": "77 quêtes du début à la fin de partie. Mets à jour le launcher, puis ouvre l'onglet Quêtes du menu Échap." },
     { "titre": "Le menu du jeu fait peau neuve", "date": "31 décembre", "texte": "Des onglets, un guide des mods, les têtes des joueurs en ligne et quatre niveaux de qualité. Mets à jour le launcher pour en profiter." }
