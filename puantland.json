@@ -26,10 +26,11 @@
   // Nouvelles affichées sur l'accueil, la plus récente en premier. Exemple :
   // { "titre": "Soirée construction", "date": "3 janvier", "texte": "Rendez-vous à 20 h." }
   "actualites": [
+    { "titre": "Bien commencer", "date": "1er janvier", "texte": "À ta première arrivée, un tuto te montre les touches et règle ton micro. Un oubli ? Échap, puis Guide : tout y est rangé. Et la page de la voix est plus simple." },
     { "titre": "Tout sous la main", "date": "1er janvier", "texte": "La touche W (Z en QWERTY) ouvre une roue animée : sac, carte, vocal, emotes, quêtes. Et V ouvre une seule page pour la voix, les groupes et le volume de chacun." },
     { "titre": "Danse avec nous", "date": "1er janvier", "texte": "Plus de 50 emotes sur une nouvelle roue, avec la touche C. Ton personnage te les montre avant. Ajoute les tiennes en déposant un fichier sur la liste." },
     { "titre": "Vois plus loin", "date": "1er janvier", "texte": "Avec Distant Horizons, les endroits que tu as explorés restent visibles au loin. Règle la distance dans Options, Graphismes, Décor lointain. Coupé sur PC léger." },
-    { "titre": "Boulon débarque", "date": "1er janvier", "texte": "Un robot moqueur vient t'embêter de temps en temps. Appelle-le avec /robot viens, ou fais-le taire avec /robot silence. Sa fiche est en haut du guide des mods." },
+    { "titre": "Boulon débarque", "date": "1er janvier", "texte": "Un robot moqueur vient t'embêter de temps en temps. Appelle-le avec /robot viens, ou fais-le taire avec /robot silence. Sa fiche est dans le Guide." },
     { "titre": "Un menu plus vivant", "date": "1er janvier", "texte": "Les pages, boutons et jauges s'animent en douceur, dans le launcher et en jeu. Pour les couper en jeu : Options, Affichage." },
     { "titre": "À l'abordage", "date": "1er janvier", "texte": "Des navires à voiles et des objets magiques à trouver. Dans l'arbre, des bonus remplacent les téléportations. Et tu peux poster tes captures dans le salon Discord." },
     { "titre": "Neuf mods de confort et des touches rangées", "date": "1er janvier", "texte": "Sacs à dos, cadavre qui garde tes objets, meubles, déco et stockage commun. B ouvre le sac, V la voix, M la carte. Mets tout à jour, puis clique sur Jouer." },
