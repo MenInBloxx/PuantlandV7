@@ -26,7 +26,7 @@
   // Nouvelles affichées sur l'accueil, la plus récente en premier. Exemple :
   // { "titre": "Soirée construction", "date": "3 janvier", "texte": "Rendez-vous à 20 h." }
   "actualites": [
-    { "titre": "Tout sous la main", "date": "1er janvier", "texte": "La touche ² ouvre une roue animée : sac, carte, repères, vocal, emotes, quêtes. Et V ouvre une seule page pour la voix, les groupes et le volume de chacun." },
+    { "titre": "Tout sous la main", "date": "1er janvier", "texte": "La touche W (Z en QWERTY) ouvre une roue animée : sac, carte, vocal, emotes, quêtes. Et V ouvre une seule page pour la voix, les groupes et le volume de chacun." },
     { "titre": "Danse avec nous", "date": "1er janvier", "texte": "Plus de 50 emotes sur une nouvelle roue, avec la touche C. Ton personnage te les montre avant. Ajoute les tiennes en déposant un fichier sur la liste." },
     { "titre": "Vois plus loin", "date": "1er janvier", "texte": "Avec Distant Horizons, les endroits que tu as explorés restent visibles au loin. Règle la distance dans Options, Graphismes, Décor lointain. Coupé sur PC léger." },
     { "titre": "Boulon débarque", "date": "1er janvier", "texte": "Un robot moqueur vient t'embêter de temps en temps. Appelle-le avec /robot viens, ou fais-le taire avec /robot silence. Sa fiche est en haut du guide des mods." },
