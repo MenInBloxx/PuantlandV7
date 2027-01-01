@@ -26,7 +26,8 @@
   // Nouvelles affichées sur l'accueil, la plus récente en premier. Exemple :
   // { "titre": "Soirée construction", "date": "3 janvier", "texte": "Rendez-vous à 20 h." }
   "actualites": [
-    { "titre": "À l'abordage", "date": "1er janvier", "texte": "Artifacts ajoute des objets magiques à trouver, et Small Ships des navires à voiles. Le guide des mods est complet, avec les mots importants en couleur. L'arbre n'a plus de téléportations : la branche Aventure donne des bonus à la place. Et tu peux poster tes captures dans le salon Discord." },
+    { "titre": "Un menu plus vivant", "date": "1er janvier", "texte": "Les pages, boutons et jauges s'animent en douceur, dans le launcher et en jeu. Pour les couper en jeu : Options, Affichage." },
+    { "titre": "À l'abordage", "date": "1er janvier", "texte": "Des navires à voiles et des objets magiques à trouver. Dans l'arbre, des bonus remplacent les téléportations. Et tu peux poster tes captures dans le salon Discord." },
     { "titre": "Neuf mods de confort et des touches rangées", "date": "1er janvier", "texte": "Sacs à dos, cadavre qui garde tes objets, meubles, déco et stockage commun. B ouvre le sac, V la voix, M la carte. Mets tout à jour, puis clique sur Jouer." },
     { "titre": "PuantLand sur Discord", "date": "1er janvier", "texte": "Ton profil Discord montre ce que tu fais : miner, te battre, conduire ou jouer au casino. Mets à jour le launcher, puis clique sur Jouer. Ça se coupe dans les réglages." },
     { "titre": "Huit nouveaux mods", "date": "1er janvier", "texte": "Chat vocal, casino, voitures, télés, appareil photo, chapeaux, nouveaux sons et Nirvana. Mets à jour le modpack, puis appuie sur V en jeu pour régler ton micro." },
