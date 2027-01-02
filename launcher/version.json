@@ -1,8 +1,8 @@
 {
-  "version": "0.32.0",
+  "version": "0.33.0",
   "base": 1,
-  "sha512": "10e846905bac1b483ffec9ca49bf205807d49fb774602e5887c8fe414c27ab5893eef64e6e4b82322bbea1bf594f29670f4f168eb3f92bd84d1fed1b49d45afa",
-  "taille": 11414083,
+  "sha512": "bd3cdcc569e84bc0088b62d291846c5b92a66efd93d6596d90ead48b532b2858c1a51b7fc5b39bd41d86f85db6b2729d5bdcb98b5ab075d89cc05b733cd4d25d",
+  "taille": 11642713,
   "complet": "PuantLand-0.8.0-windows.7z",
   "completSha512": "3ff8a5336b4a1cdaedac9df7b226fc9d8579204eaf82edca814367115e4b8cb4c92061b217f25a255191ecec4bce7188c6397a00bdd22af0c1786500e31e7abb"
 }
