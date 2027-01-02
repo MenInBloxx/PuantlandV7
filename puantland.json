@@ -26,6 +26,7 @@
   // Nouvelles affichées sur l'accueil, la plus récente en premier. Exemple :
   // { "titre": "Soirée construction", "date": "3 janvier", "texte": "Rendez-vous à 20 h." }
   "actualites": [
+    { "titre": "Des applis pour ton téléphone", "date": "2 janvier", "image": "nouvelles/telephone-applis.png", "texte": "Ouvre ton **commerce**, poste sur **PuantGram**, bats les autres à **Snake** et prends des **photos** à imprimer. Les notifications s'affichent en haut du jeu, il y a **12 fonds d'écran**, et le **tuto** t'apprend tout : __Échap__, puis **Guide**." },
     { "titre": "Un ciel tout propre", "date": "2 janvier", "texte": "Avec le shader **Photon**, les étoiles ne passent plus **à travers le sol**, et il n'y a plus de **points noirs** dans le ciel." },
     { "titre": "Ton téléphone", "date": "2 janvier", "image": "nouvelles/telephone.png", "texte": "Messages, **appels masqués**, **FaceTime**, homes et TP : tout est dans ton **téléphone**. Tu en reçois un en arrivant. Lève-le avec le **clic droit** ou __Flèche haut__. Perdu en mourant ? 6 fers, 1 vitre, 1 redstone et 1 cuivre pour le refaire. Et écris à **Boulon**, il adore ça." },
     { "titre": "Ta base, ton équipe", "date": "2 janvier", "image": "nouvelles/territoire.png", "texte": "Ouvre le **menu rapide** avec __W__, puis **Terrains**. **Clique** ou **glisse** sur la carte pour protéger ta base. À côté, gère ton **équipe** et discute avec elle." },
